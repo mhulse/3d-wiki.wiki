@@ -1,9 +1,3 @@
-**See also:**
-
-* I’ve posted some [companion vids on Youtube](https://www.youtube.com/channel/UCFoE0SgDe0t82Ra2UAit57Q)
-* [[Blender tips and notes]]
-* [[Blender and Unity tips and notes]]
-
 ## Add-ons
 
 ### Free
