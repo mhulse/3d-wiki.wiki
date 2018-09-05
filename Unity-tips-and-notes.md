@@ -1,5 +1,5 @@
 * I’ve posted some [companion vids on Youtube](https://www.youtube.com/channel/UCFoE0SgDe0t82Ra2UAit57Q)
-* [[Blender tips and notes]]
+* [[Tips, tricks, techniques and notes]]
 * [[My 2016 add-ons, key binding mods and other user prefs]]
 
 ## Blender/Unity Asset Organization
