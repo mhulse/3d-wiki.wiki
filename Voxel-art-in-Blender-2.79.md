@@ -76,6 +76,8 @@ Using extrude (<kbd>E</kbd>), build a simple character mesh:
 
 ![](https://user-images.githubusercontent.com/218624/45931708-7a850300-bf26-11e8-9969-e23da733be22.png)
 
+![](https://user-images.githubusercontent.com/218624/45931840-7d80f300-bf28-11e8-9bf7-55550d2ef08b.png)
+
 ## TODO
 
 - Add frills to mesh to make more unique
