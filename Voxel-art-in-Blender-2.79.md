@@ -69,3 +69,24 @@ Once you have moved your object to a desired location, use <kbd>CTRL</kbd> + <kb
 Next, apply the “Mirror” modifier and set it to mirror along the `Y` axis.
 
 ![](https://user-images.githubusercontent.com/218624/45924506-5ee21400-beb6-11e8-973d-c965a30c12c3.gif)
+
+## Build your character
+
+Using extrude (<kbd>E</kbd>), build a simple character mesh:
+
+![](https://user-images.githubusercontent.com/218624/45931708-7a850300-bf26-11e8-9969-e23da733be22.png)
+
+## TODO
+
+- Add frills to mesh to make more unique
+- Apply mirror and clean up mesh
+- Texture map
+- Add rigging (use IK)
+- Animations/poses
+- Export FBX to Unity
+- Setup simple platform game using character
+- Bonus! Pixel art tiles
+
+## Links
+
+- [How to animate your character in three minutes!](https://www.youtube.com/watch?v=3Hmhtwq8Fpc&t)
