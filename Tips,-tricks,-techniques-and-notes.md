@@ -4,6 +4,12 @@
 
 ![](https://user-images.githubusercontent.com/218624/33346553-fe8b4132-d444-11e7-93d7-bd98992700e3.png)
 
+## Normals auto smooth
+
+Here’s an example of an object set to smooth shading, and then with auto smooth (angle of 60º, which works well for most models):
+
+https://user-images.githubusercontent.com/218624/45937855-471f9400-bf79-11e8-9581-19be4aec94e8.gif
+
 ## Blender 2.77: Create new vertex, edge or planar face
 
 Here’s an example in ortho side view:
@@ -645,6 +651,14 @@ In object mode, with an object selected, put cursor where you want the point of 
 * Unhide the new object using <kbd>ALT</kbd> + <kbd>H</kbd>.
 
 ![](https://cloud.githubusercontent.com/assets/218624/13378167/15fda3c4-ddb0-11e5-8ab0-3964c3872021.gif)
+
+## Bool tool add-on
+
+First, enable the plugin via the user prefs:
+
+https://user-images.githubusercontent.com/218624/45937610-8993a180-bf76-11e8-881c-8739476d5df4.png
+
+Now you can use <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>B</kbd> to access a boolean contextual menu.
 
 ## Copy/paste
 
