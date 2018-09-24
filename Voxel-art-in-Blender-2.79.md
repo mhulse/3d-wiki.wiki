@@ -54,15 +54,27 @@ You should end up with a 2-unit tall reference object that looks like:
 
 **Note:** Scene shader is set to “Wireframe” (click <kbd>Z</kbd> key and choose “Wireframe”).
 
-## Voxel/pixel unit
+## Voxel template object
 
 Create a new cube mesh object; upon it’s creation, set the size to `0.03125`. This will create a cube that is 0.0625 square:
 
 ![](https://user-images.githubusercontent.com/218624/45924618-81c1f780-beb9-11e8-89ae-edbc6edd3f07.png)
 
-## Mirroring
+Move this object off to the side for use later (see below).
 
-In object mode, move your 1/16 sized cube to a good starting location; in this case, I’m starting with the feet.
+## Voxel-like character
+
+For this tutorial, I’m going to create a really basic voxel-like character.
+
+### Voxel starting point
+
+Select the voxel template object and <kbd>CMD</kbd> + <kbd>C</kbd> to copy and paste in place.
+
+In object mode, move your 1/16 voxel template object to a good starting location; in this case, I’m starting with the feet.
+
+### Mirroring
+
+**This is optional, but could save you time depending on complexity of character.**
 
 Once you have moved your object to a desired location, use <kbd>CTRL</kbd> + <kbd>A</kbd> and reset the object’s location.
 
@@ -70,7 +82,7 @@ Next, apply the “Mirror” modifier and set it to mirror along the `Y` axis.
 
 ![](https://user-images.githubusercontent.com/218624/45924506-5ee21400-beb6-11e8-973d-c965a30c12c3.gif)
 
-## Build your character
+### Basic character structure
 
 Using extrude (<kbd>E</kbd>), build a simple character mesh:
 
@@ -78,10 +90,21 @@ Using extrude (<kbd>E</kbd>), build a simple character mesh:
 
 ![](https://user-images.githubusercontent.com/218624/45931840-7d80f300-bf28-11e8-9bf7-55550d2ef08b.png)
 
+### Apply mirror and cleanup
+
+Once you’re happy with the basic end result, apply the mirror modifiers:
+
+![](https://user-images.githubusercontent.com/218624/45933179-88458300-bf3c-11e8-8aab-d3c9ecfc08d5.png)
+
+Select all of the character’s body parts and use <kbd>CTRL</kbd> + <kbd>J</kbd> to make them one object:
+
+![](https://user-images.githubusercontent.com/218624/45933308-c8a60080-bf3e-11e8-8b52-61b801fb6bf9.gif)
+
+Go into edit mode and clean up any interior faces: Select face and use <kbd>X</kbd> key to delete “face”.
+
 ## TODO
 
 - Add frills to mesh to make more unique
-- Apply mirror and clean up mesh
 - Texture map
 - Add rigging (use IK)
 - Animations/poses
