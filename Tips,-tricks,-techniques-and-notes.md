@@ -8,7 +8,7 @@
 
 Here’s an example of an object set to smooth shading, and then with auto smooth (angle of 60º, which works well for most models):
 
-https://user-images.githubusercontent.com/218624/45937855-471f9400-bf79-11e8-9581-19be4aec94e8.gif
+![](https://user-images.githubusercontent.com/218624/45937855-471f9400-bf79-11e8-9581-19be4aec94e8.gif)
 
 ## Blender 2.77: Create new vertex, edge or planar face
 
