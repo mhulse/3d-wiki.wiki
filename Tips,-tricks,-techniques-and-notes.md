@@ -1,4 +1,4 @@
-### Pivot point origin
+## Pivot point origin
 
 Press <kbd>.</kbd> to change rotation around, for example, the 3d cursor; press <kbd>;</kbd> to change pivot point back to normal setting.
 
