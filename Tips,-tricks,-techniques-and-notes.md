@@ -1,3 +1,11 @@
+## UI window management
+
+If not visible already, use <kbd>SHIFT</kbd> + <kbd>SPACE</kbd> to show the *Outliner*/*Property Area* area types; once this “sidebar” is visible, there should be an “ear” you can grab. Click and drag this ear to create a new window.
+
+To remove a window area, either drag the ear towards the direction you want to collapse, or right click on the split line and choose either “join area” or “split area”:
+
+![](https://user-images.githubusercontent.com/218624/45992598-9cbe7400-c03f-11e8-993a-2667e818ff92.gif)
+
 ## Shade smooth, bevel and split
 
 … makes for a nice looking mesh:
