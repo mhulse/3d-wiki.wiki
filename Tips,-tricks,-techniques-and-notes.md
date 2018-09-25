@@ -1,3 +1,7 @@
+### Pivot point origin
+
+Press <kbd>.</kbd> to change rotation around, for example, the 3d cursor; press <kbd>;</kbd> to change pivot point back to normal setting.
+
 ## UI window management
 
 If not visible already, use <kbd>SHIFT</kbd> + <kbd>SPACE</kbd> to show the *Outliner*/*Property Area* area types; once this “sidebar” is visible, there should be an “ear” you can grab. Click and drag this ear to create a new window.
