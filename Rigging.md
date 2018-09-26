@@ -55,9 +55,9 @@ Alternatively, press <kbd>A</kbd> to select all (or right-click to select indivi
 > **There are two main ways to pose a chain of bones:**
 
 > “Forward Kinematics” (FK) is the normal way of manipulating a bone chain, based on parent-child relationships. You need to rotate each bone individually.
-
+> 
 > Inverse Kinematics (IK) is another way, where the movement of the chain is determined by a “target” bone (and optionally a “pole target” bone) instead of the normal parent-child relationships. Basically you position the end of the chain, and the IK solver calculates what the rest of the bones need to do in order to make that happen.
-
+> 
 > - [What is Inverse Kinematics?](https://blender.stackexchange.com/a/71093/15846)
 
 #### Pole targets
