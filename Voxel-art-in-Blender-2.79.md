@@ -23,9 +23,9 @@ For voxel/pixel-like art in Blender, I want to create a grid that has 16 grid un
 Create a `0.5` unit cube; select a 3D object, hit <kbd>TAB</kbd> to enter edit mode, and:
 
 - Click the <kbd>N</kbd> key; this will toggle the “Show Properties region” menu
-- Scroll down to the “Display” section and change “Lines” to `256`, “Scale” to `0.625` and “Subdivisions” to `1`:  
+- Scroll down to the “Display” section and change “Lines” to `256`, “Scale” to `0.0625` and “Subdivisions” to `1`:  
     ![](https://user-images.githubusercontent.com/218624/45921063-1c431c00-be63-11e8-99c7-f33838a89124.png)
-    - `0.5` / `8` = `0.625`; note that blender rounds this number down to `0.62`
+    - `0.5` / `8` = `0.0625`; note that blender rounds this number down to `0.062`
 - Scroll down to “Edge Info” and check “Length”  
     ![](https://user-images.githubusercontent.com/218624/45921418-e9e8ed00-be69-11e8-89af-7ad36cc35ec8.png)
 
