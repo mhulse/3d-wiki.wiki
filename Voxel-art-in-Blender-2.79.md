@@ -12,7 +12,7 @@ Make sure these settings are enabled:
 
 1. Snap during transform
 1. Snap to: Increment
-1. **Disable** absolute grid alignment (you may need to toggle this setting [depending on situation](https://www.youtube.com/watch?v=TbjQY9-Iy1k))
+1. **Disable** absolute grid alignment (you may need to toggle this setting [depending on situation](https://www.youtube.com/watch?v=TbjQY9-Iy1k)) … I have found that you want to use absolute grid alignment when alighting a single line of verts/edges/faces and disable it when moving objects.
 
 **IMPORTANT:** Make sure the center point of 3D object is precisely on grid. I have found that it works best to always set object’s origin points to the 0,0,0 coordinate and only move/scale/rotate objects in edit mode only:
 
