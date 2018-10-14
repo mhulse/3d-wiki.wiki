@@ -14,6 +14,10 @@ Make sure these settings are enabled:
 1. Snap to: Increment
 1. **Disable** absolute grid alignment (you may need to toggle this setting [depending on situation](https://www.youtube.com/watch?v=TbjQY9-Iy1k))
 
+**IMPORTANT:** Make sure the center point of 3D object is precisely on grid. I have found that it works best to always set object’s origin points to the 0,0,0 coordinate and only move/scale/rotate objects in edit mode only:
+
+![](https://user-images.githubusercontent.com/218624/46912904-cb40b800-cf36-11e8-8200-bf176c80cb79.png)
+
 ### Grid size
 
 In Blender, as a default, I set my grid “scale” to `0.5` unit, and my default cube to `0.5` radius, as this matches Unity’s unit/default scale/unit/cube size.
