@@ -708,9 +708,11 @@ Next, click <kbd>ALT</kbd> + <kbd>C</kbd> and choose “Mesh from Curve/Meta/Sur
 
 Alternatively, you may want to import SVG, select curve, convert it to `3D` in the properties panel. From there, convert curve to mesh using `Curve into mesh` technique.
 
-## Curve into mesh
+## Convert to: Curve from mesh or mesh from curve
 
-<kbd>ALT</kbd> + <kbd>C</kbd> and choose `Mesh from Curve`.
+<kbd>ALT</kbd> + <kbd>C</kbd> and choose `Curve from Mesh/Text` or `Mesh from Curve/Meta/Surf/Text`.
+
+Watch an example here: [Blender quick tip - Pipes](https://www.youtube.com/watch?v=EVIHttdwes0)
 
 ### Solidify a mesh from curve
 
