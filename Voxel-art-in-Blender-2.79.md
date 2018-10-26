@@ -22,6 +22,8 @@ Make sure these settings are enabled:
 
 ![](https://user-images.githubusercontent.com/218624/47591408-569d4e80-d924-11e8-9eaa-5e34efbdb17f.png)
 
+When done scaling, reset your object’s origin point back to 0,0,0.
+
 ### Grid size
 
 In Blender, as a default, I set my grid “scale” to `0.5` unit, and my default cube to `0.5` radius, as this matches Unity’s unit/default scale/unit/cube size.
