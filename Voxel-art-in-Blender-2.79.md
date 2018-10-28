@@ -18,7 +18,7 @@ Make sure these settings are enabled:
 
 ![](https://user-images.githubusercontent.com/218624/46912904-cb40b800-cf36-11e8-8200-bf176c80cb79.png)
 
-**NOTE:** You may need to force-fit an object to the grid; I have found that a good trick is to go into object mode, select your object, set it’s origin point to be on a corner point of the grid, and then open the properties panel (<kbd>T</kbd> key), and in the `dimensions` input, do the math to scale the object to fit the grid. For example, grid unit size of `0.03125`, then multiple * 8, becomes 0.25; now the object is 8 grid units high:
+**NOTE:** You may need to force-fit an object to the grid; I have found that a good trick is to go into object mode, select your object, set it’s origin point to be on a corner point of the grid from where you want the scale origin, and then open the properties panel (<kbd>T</kbd> key), and in the `dimensions` input, do the math to scale the object to fit the grid. For example, grid unit size of `0.03125`, then multiple * 8, becomes 0.25; now the object is 8 grid units high:
 
 ![](https://user-images.githubusercontent.com/218624/47591408-569d4e80-d924-11e8-9eaa-5e34efbdb17f.png)
 
