@@ -1,3 +1,21 @@
+## Naming, using scenes
+
+You can manage scenes using the “Scene data-block menu”:
+
+![](https://user-images.githubusercontent.com/218624/47978696-0fc1fe00-e074-11e8-9e4a-223d99034779.png)
+
+Clicking the “add” <kbd>+</kbd> will give you these options:
+
+- **New:** Creates an empty scene with default values.
+- **Copy Settings:** Creates an empty scene, but also copies the settings from the active scene into the new one.
+- **Link Objects:** Creates a new scene with the same settings and contents as the active scene. Objects are linked and are literally the same between scenes.
+- **Link Object Data:** Creates new, duplicate copies of all of the objects in the currently selected scene, but each one of those duplicate objects will have links to the object-data (meshes, materials, etc.)
+- **Full Copy:** This option creates a fully independent scene with copies of the active scene's contents.
+
+Clicking the “delete” <kbd>x</kbd> will delete the currently selected scene.
+
+- [Blender 2.79 Manual: Data System » Scenes » Introduction](https://docs.blender.org/manual/ko/dev/data_system/scenes/introduction.html#controls)
+
 ## Clear scale, rotation and position
 
 Select object and press <kbd>ALT</kbd> + <kbd>S</kbd>, <kbd>ALT</kbd> + <kbd>R</kbd>, <kbd>ALT</kbd> + <kbd>G</kbd> to clear scale, rotation and position, respectively.
