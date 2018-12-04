@@ -1,3 +1,31 @@
+## Navigation
+
+These notes are based on [Wacom mapping](#wacom-mapping).
+
+- **Rotate:** Click on background with pen and drag
+- **Translate:** Click on background with pen, click <kbd>MMB</kbd> (top pen button) and drag
+- **Zoom:** Click on background with pen, click <kbd>RMB</kbd> (bottom pen button) and drag
+
+## Sculpt mode
+
+### Smoothing
+
+Hold down shift key in a tool to smooth
+
+### Change brush depth or size
+
+<kbd>RMB</kbd> on mesh and drag either along x or y to change depth or size:
+
+![](https://user-images.githubusercontent.com/218624/49425374-3a29d880-f752-11e8-8ef6-ddb4abec8a38.gif)
+
+### Resolution
+
+> Starting out, try to stay as low as possible for as long as possible, only increasing when you're ready to refine on the next level of detail.
+>
+> For optimal target density, go for the minimum needed to provide the correct “non faceted” look at the correct distance you need.
+>
+> h/t @caseydedore
+
 ## Wacom mapping
 
 Model: **Wacom Intuos Drawing Tablet, 7.9"x 6.3", Black (CTL4100)**
