@@ -24,7 +24,7 @@ Hold down shift key in a tool to smooth
 >
 > For optimal target density, go for the minimum needed to provide the correct “non faceted” look at the correct distance you need.
 >
-> h/t @caseydedore
+> h/t [@caseydedore](https://github.com/caseydedore)
 
 ## Wacom mapping
 
