@@ -6,6 +6,12 @@ These notes are based on [Wacom mapping](#wacom-mapping).
 - **Translate:** Click on background with pen, click <kbd>MMB</kbd> (top pen button) and drag
 - **Zoom:** Click on background with pen, click <kbd>RMB</kbd> (bottom pen button) and drag
 
+## Shaders
+
+### Apply to all
+
+If you have multiple objects, you can right-click on a shader and “Apply to all”. Conversely, if you have a single object, just click on the shader.
+
 ## Sculpt mode
 
 ### Smoothing
@@ -18,13 +24,29 @@ Hold down shift key in a tool to smooth
 
 ![](https://user-images.githubusercontent.com/218624/49425374-3a29d880-f752-11e8-8ef6-ddb4abec8a38.gif)
 
-### Resolution
+### Optimal resolution
 
 > Starting out, try to stay as low as possible for as long as possible, only increasing when you're ready to refine on the next level of detail.
 >
 > For optimal target density, go for the minimum needed to provide the correct “non faceted” look at the correct distance you need.
 >
 > h/t [@caseydedore](https://github.com/caseydedore)
+
+### Resolution test
+
+> Take a test object, increase the mesh resolution a bunch, test tools, then keep going until things seem slow, then you know the limits of a single object while sculpting.
+>
+> h/t [@caseydedore](https://github.com/caseydedore)
+
+## Voxel sculpting
+
+### Per-object resolution
+
+Using the VoxTree (layers) you can have multiple objects that are resolution-independent of one another. This is useful due to the fact that smaller objects may need less resolution/voxel density than larger ones (or objects that need more detail).
+
+### Merging objects of differing resolutions
+
+When they merge, the highest resolution object is the target resolution for all objects in the merge.
 
 ## Wacom mapping
 
