@@ -1,3 +1,13 @@
+## Pro tip: High poly paint and bake to low poly
+
+> … if you paint onto a sculpt, then try baking to lowpoly
+> make SURE your paint layers are not named the same as your sculpt layers, or else the lowpoly bake will not take
+> … say your sculpt is named "hair" and your paint layer for the sculpt is named "hair"
+> the baking process will try to take the name of the sculpt as the layer it should bake texture information to
+so in this case, the name conflicts and it doesn't bake
+> but won't ever let you know whats up
+> to fix this, you simply make sure the sculpt is NOT named the same as the paint layer, or vice versa
+
 ## Navigation
 
 These notes are based on [Wacom mapping](#wacom-mapping).
