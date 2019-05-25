@@ -8,6 +8,8 @@ so in this case, the name conflicts and it doesn't bake
 > but won't ever let you know whats up
 > to fix this, you simply make sure the sculpt is NOT named the same as the paint layer, or vice versa
 
+h/t @caseydedore
+
 ## Navigation
 
 These notes are based on [Wacom mapping](#wacom-mapping).
